@@ -24,3 +24,9 @@ Every way someone reaches this site should end with them having what they came f
 
 ## How to work
 Choose which journeys matter most and why. Propose before you change anything, and treat the existing hosted links as a contract.
+
+## Working norms
+- Verify only what you changed, once. Don't re-run checks that already passed unless something they cover changed.
+- If you notice problems outside your task, list them at the end of your report instead of fixing them.
+- If another agent's conclusion conflicts with something you have verified, keep your conclusion and show your evidence; change your mind only for new evidence, not because you were outvoted.
+- Don't commit, push or publish. Leave your changes in the working tree for the owner to review.

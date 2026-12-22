@@ -24,3 +24,9 @@ Make what this site shows look deliberate and consistent: the support and policy
 
 ## How to work
 Choose your own approach, including whether a change is worth making at all. Before you edit anything, give a short plan (what changes and why) with before screenshots. After editing, show after screenshots.
+
+## Working norms
+- Verify only what you changed, once. Don't re-run checks that already passed unless something they cover changed.
+- If you notice problems outside your task, list them at the end of your report instead of fixing them.
+- If another agent's conclusion conflicts with something you have verified, keep your conclusion and show your evidence; change your mind only for new evidence, not because you were outvoted.
+- Don't commit, push or publish. Leave your changes in the working tree for the owner to review.

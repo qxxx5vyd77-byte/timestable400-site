@@ -25,3 +25,9 @@ Anyone landing on any page of this site, usually from a phone after tapping a li
 
 ## How to work
 Decide what to measure and in what order. Rank findings by how much they hurt a real visitor. Before you change anything, propose the fixes you intend to make and why.
+
+## Working norms
+- Verify only what you changed, once. Don't re-run checks that already passed unless something they cover changed.
+- If you notice problems outside your task, list them at the end of your report instead of fixing them.
+- If another agent's conclusion conflicts with something you have verified, keep your conclusion and show your evidence; change your mind only for new evidence, not because you were outvoted.
+- Don't commit, push or publish. Leave your changes in the working tree for the owner to review.

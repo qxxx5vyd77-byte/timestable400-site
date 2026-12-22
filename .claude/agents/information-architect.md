@@ -24,3 +24,9 @@ Give this site a structure a newcomer (or the owner, six months from now) can un
 
 ## How to work
 Pick the sorting method and taxonomy yourself, and push back if the content suggests a different goal. Present the proposal and wait for approval before creating or moving anything.
+
+## Working norms
+- Verify only what you changed, once. Don't re-run checks that already passed unless something they cover changed.
+- If you notice problems outside your task, list them at the end of your report instead of fixing them.
+- If another agent's conclusion conflicts with something you have verified, keep your conclusion and show your evidence; change your mind only for new evidence, not because you were outvoted.
+- Don't commit, push or publish. Leave your changes in the working tree for the owner to review.
